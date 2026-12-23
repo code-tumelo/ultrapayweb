@@ -11,3 +11,6 @@ export const COMPANY = {
   informationOfficerEmail: "", // POPIA Information Officer; falls back to email when empty
   lastUpdated: "16 November 2026",
 };
+
+// Canonical address of the live site, used for SEO tags, the sitemap and robots.txt.
+export const SITE_URL = "https://www.ultrapay.co.za";
