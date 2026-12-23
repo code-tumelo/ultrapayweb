@@ -13,7 +13,6 @@ const links = [
   { href: "/#unbanked", label: "No bank account" },
   { href: "/#features", label: "Features" },
   { href: "/#why", label: "Why UltraPay" },
-  { href: "/our-story", label: "Our story" },
 ];
 
 export function Wordmark({ inverted = false }: { inverted?: boolean }) {
