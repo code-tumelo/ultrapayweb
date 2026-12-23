@@ -9,7 +9,7 @@ import { STORY, STORY_INTRO, STORY_TITLE } from "@/lib/story";
 
 const path = "/ultra-pay-south-africa-global-fintech-journey";
 const url = `${SITE_URL}${path}`;
-const title = "Ultra Pay South Africa | From FirstRand Risepreneur of the Year 2023 to Global Fintech Innovation";
+const title = "Ultra Pay South Africa | From FirstRand Eastern Cape Risepreneur of the Year 2023 to Global Fintech Innovation";
 const description =
   "Discover Ultra Pay’s journey through FirstRand Bank’s entrepreneurial programmes, national EDHE recognition, ERNRAM mentorship and its ambition to build a globally competitive fintech ecosystem from South Africa.";
 const image = { url: "/story/andile-mtshemla.jpg", width: 520, height: 650, alt: "Andile Austin Mtshemla, founder of Ultra Pay" };
