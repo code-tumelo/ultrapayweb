@@ -129,6 +129,21 @@ function CompetitionLogos() {
   );
 }
 
+// Shown after the section about FirstRand's programmes.
+const FIRSTRAND_BEFORE = "The people behind the vision";
+
+function FirstRandLogo() {
+  return (
+    <aside aria-label="FirstRand" className="mt-12 rounded-3xl bg-white p-8 ring-1 ring-ink/10">
+      <Image src="/story/logos/firstrand.png" alt="FirstRand" width={300} height={62} unoptimized style={{ height: 36, width: "auto" }} />
+      <p className="mt-6 text-sm leading-relaxed text-charcoal-soft">
+        FirstRand funded the Risepreneur Programme that Andile took part in. Its logo doesn&apos;t mean it endorses
+        Ultra Pay or is its banking partner.
+      </p>
+    </aside>
+  );
+}
+
 export default function StoryPage() {
   return (
     <main className="min-h-screen bg-background">
@@ -164,6 +179,7 @@ export default function StoryPage() {
                 if (type === "h2")
                   return (
                     <Fragment key={text}>
+                      {text === FIRSTRAND_BEFORE && <FirstRandLogo />}
                       {text === LOGOS_BEFORE && <CompetitionLogos />}
                       <h2 className="mt-16 font-display text-3xl font-semibold leading-tight tracking-tight text-ink md:text-4xl">
                         {text}
