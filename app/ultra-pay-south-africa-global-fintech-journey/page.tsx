@@ -137,8 +137,7 @@ function FirstRandLogo() {
     <aside aria-label="FirstRand" className="mt-12 rounded-3xl bg-white p-8 ring-1 ring-ink/10">
       <Image src="/story/logos/firstrand.png" alt="FirstRand" width={300} height={62} unoptimized style={{ height: 36, width: "auto" }} />
       <p className="mt-6 text-sm leading-relaxed text-charcoal-soft">
-        FirstRand funded the Risepreneur Programme that Andile took part in. Its logo doesn&apos;t mean it endorses
-        Ultra Pay or is its banking partner.
+        FirstRand funded the Risepreneur Programme that Andile took part in.
       </p>
     </aside>
   );
