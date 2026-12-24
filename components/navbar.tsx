@@ -13,6 +13,7 @@ const links = [
   { href: "/#unbanked", label: "No bank account" },
   { href: "/#features", label: "Features" },
   { href: "/#why", label: "Why UltraPay" },
+  { href: "/about", label: "About us" },
   { href: "/ultra-pay-south-africa-global-fintech-journey", label: "Our story" },
 ];
 

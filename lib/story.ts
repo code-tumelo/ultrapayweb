@@ -17,6 +17,7 @@ export const STORY: Block[] = [
   { type: "p", text: "Building a technology ecosystem requires more than an idea. It requires people who can translate an ambitious vision into working technology." },
   { type: "p", text: "Andile has been supported through strategic mentorship from Ramsay McCaull and Ernest Rajcumar, Executives of ERNRAM Consultants. Their guidance has formed part of the journey as Ultra Pay has moved from its early entrepreneurial development stages towards a more defined commercial and technology strategy." },
   { type: "p", text: "The technical development of the platform has also been central to its progress." },
+  { type: "p", text: "Tumelo Moletsane, Ultra Pay’s Chief Technology Officer, has played an important role in the technical direction of the initiative. His technical ability and contribution to the development of the platform form an important part of the team's effort to turn the original concept into a technology ecosystem." },
   { type: "p", text: "For Andile, the ambition has always been to bring together the right combination of entrepreneurial thinking, technical capability, strategic guidance and commercial partnerships." },
   { type: "h2", text: "An early belief from a South African broadcasting legend: Bob Mabena" },
   { type: "p", text: "Long before Ultra Pay received recognition, one of the people Andile approached was the late Bob Mabena, affectionately known as “The Jammer”." },
@@ -116,7 +117,10 @@ export const STORY: Block[] = [
   { type: "p", text: "The ambition is to bring these participants into a connected ecosystem where digital activity becomes a foundation for wider economic participation." },
   { type: "p", text: "Ultra Pay is still on its journey, but the direction is increasingly clear. It wants to become one of Africa’s leading homegrown fintech and technology ecosystems, built on practical solutions and designed with the potential to compete in the global digital economy." },
   { type: "p", text: "Built in South Africa. Designed for Africa. Ambitious enough for the world." },
-  { type: "h2", text: "About Ultra Pay" },
-  { type: "p", text: "Ultra Pay is a South African fintech and technology initiative founded by Andile Austin Mtshemla. Developed through the entrepreneurial journey associated with FirstRand Bank’s FirstJob and Risepreneur Programme, the platform is focused on connecting digital payments with transport technology, financial services integration, merchant participation, connectivity and Value-Added Services." },
-  { type: "p", text: "Its long-term vision is to build an integrated ecosystem that creates opportunities for commuters, taxi drivers, taxi owners, associations, vendors, small businesses and wider commercial partners." },
+];
+
+// The article's "About Ultra Pay" section, shown on the About us page.
+export const ABOUT = [
+  "Ultra Pay is a South African fintech and technology initiative founded by Andile Austin Mtshemla. Developed through the entrepreneurial journey associated with FirstRand Bank’s FirstJob and Risepreneur Programme, the platform is focused on connecting digital payments with transport technology, financial services integration, merchant participation, connectivity and Value-Added Services.",
+  "Its long-term vision is to build an integrated ecosystem that creates opportunities for commuters, taxi drivers, taxi owners, associations, vendors, small businesses and wider commercial partners.",
 ];

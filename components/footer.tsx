@@ -6,6 +6,7 @@ const links = [
   { href: "/#how", label: "How it works" },
   { href: "/#features", label: "Features" },
   { href: "/#why", label: "Why UltraPay" },
+  { href: "/about", label: "About us" },
   { href: "/ultra-pay-south-africa-global-fintech-journey", label: "Our story" },
   { href: "/contact", label: "Contact" },
   { href: "/privacy", label: "Privacy Policy" },
