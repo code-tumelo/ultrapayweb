@@ -19,7 +19,7 @@ export const tumelo = {
   "@id": `${SITE_URL}/about#tumelo-moletsane`,
   name: "Tumelo Moletsane",
   jobTitle: "Chief Technology Officer",
-  image: `${SITE_URL}/story/tumelo-moletsane.jpg`,
+  image: `${SITE_URL}/story/tumelo-moletsane-cto.jpg`,
   url: `${SITE_URL}/about`,
   worksFor: { "@id": orgId },
 };

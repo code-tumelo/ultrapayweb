@@ -34,7 +34,7 @@ const team = [
     name: "Tumelo Moletsane",
     initials: "TM",
     role: "Chief Technology Officer",
-    photo: "/story/tumelo-moletsane.jpg",
+    photo: "/story/tumelo-moletsane-cto.jpg",
     bio: "Tumelo plays an important role in Ultra Pay’s technical direction and in the development of the platform.",
   },
 ];
