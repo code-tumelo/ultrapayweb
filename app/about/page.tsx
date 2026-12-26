@@ -3,9 +3,11 @@ import Image from "next/image";
 
 import { Footer } from "@/components/footer";
 import { ContactDetails } from "@/components/legal-page";
+import { JsonLd } from "@/components/json-ld";
 import { Navbar } from "@/components/navbar";
 import { Button } from "@/components/ui/button";
-import { COMPANY } from "@/lib/company";
+import { COMPANY, SITE_URL } from "@/lib/company";
+import { graph, organization } from "@/lib/schema";
 import { ABOUT } from "@/lib/story";
 
 const title = "About us | UltraPay";
@@ -40,6 +42,7 @@ const team = [
 export default function AboutPage() {
   return (
     <main className="min-h-screen bg-background">
+      <JsonLd data={graph({ "@type": "AboutPage", name: title, url: `${SITE_URL}/about`, mainEntity: { "@id": organization["@id"] } })} />
       <Navbar />
 
       <section className="container pb-20 pt-32 md:pt-40">

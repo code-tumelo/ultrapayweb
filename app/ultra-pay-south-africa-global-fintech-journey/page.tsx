@@ -3,8 +3,10 @@ import { Fragment } from "react";
 import Image from "next/image";
 
 import { Footer } from "@/components/footer";
+import { JsonLd } from "@/components/json-ld";
 import { Navbar } from "@/components/navbar";
 import { COMPANY, SITE_URL } from "@/lib/company";
+import { andile, graph, organization, tumelo } from "@/lib/schema";
 import { STORY, STORY_INTRO, STORY_TITLE } from "@/lib/story";
 
 const path = "/ultra-pay-south-africa-global-fintech-journey";
@@ -62,35 +64,19 @@ export const metadata: Metadata = {
   twitter: { card: "summary_large_image", title, description, images: [image] },
 };
 
-const organization = {
-  "@type": "Organization",
-  "@id": `${SITE_URL}/#organization`,
-  name: COMPANY.brand,
-  alternateName: "Ultra Pay",
-  legalName: COMPANY.legalName,
-  url: SITE_URL,
-  logo: `${SITE_URL}/brand/ultrapay-logo.png`,
-  email: COMPANY.email,
-  founder: { "@type": "Person", name: "Andile Austin Mtshemla" },
-};
-
-const jsonLd = {
-  "@context": "https://schema.org",
-  "@graph": [
-    organization,
-    {
-      "@type": "Article",
-      headline: STORY_TITLE,
-      description,
-      image: `${SITE_URL}${image.url}`,
-      datePublished: published,
-      inLanguage: "en-ZA",
-      mainEntityOfPage: url,
-      author: { "@id": organization["@id"] },
-      publisher: { "@id": organization["@id"] },
-    },
-  ],
-};
+const jsonLd = graph({
+  "@type": "Article",
+  headline: STORY_TITLE,
+  description,
+  image: `${SITE_URL}${image.url}`,
+  datePublished: published,
+  inLanguage: "en-ZA",
+  mainEntityOfPage: url,
+  author: { "@id": organization["@id"] },
+  publisher: { "@id": organization["@id"] },
+  about: { "@id": organization["@id"] },
+  mentions: [{ "@id": andile["@id"] }, { "@id": tumelo["@id"] }],
+});
 
 // Shown after this section, next to the text about the competition.
 const LOGOS_BEFORE = "Building beyond the awards";
@@ -146,10 +132,7 @@ function FirstRandLogo() {
 export default function StoryPage() {
   return (
     <main className="min-h-screen bg-background">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }}
-      />
+      <JsonLd data={jsonLd} />
       <Navbar />
 
       <article>
